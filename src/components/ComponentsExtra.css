@@ -1,0 +1,320 @@
+/* Extra styles for Home landing sections (Collections / Promo / Deals / Reviews / Blog / Footer) */
+
+/* Shared section headers */
+.section-header,
+.section-header-centered,
+.section-header-split {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.section-header {
+  justify-content: flex-start;
+}
+
+.section-header-centered {
+  justify-content: center;
+}
+
+.section-header-split {
+  justify-content: space-between;
+}
+
+.section-title {
+  font-size: var(--fs-4xl);
+  font-weight: 800;
+  color: var(--secondary-color);
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+
+.section-title span.luxury-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--primary-color);
+  margin-left: 0.5rem;
+}
+
+.section-line {
+  height: 2px;
+  width: 100%;
+  background: rgba(17, 24, 39, 0.08);
+  border-radius: 999px;
+}
+
+/* Featured Products (Collections) */
+.featured-section {
+  padding: 6rem 0;
+}
+
+.tabs-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.tab-btn {
+  padding: 0.8rem 1.8rem;
+  border-radius: 50px;
+  border: 1px solid #e5e7eb;
+  color: var(--text-light);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: var(--fs-xs);
+  letter-spacing: 1.5px;
+  background: var(--white);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+  transition: var(--transition);
+}
+
+.tab-btn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(249, 115, 22, 0.1);
+}
+
+.tab-btn.active {
+  border-color: var(--secondary-color);
+  background: var(--secondary-color);
+  color: var(--white);
+  box-shadow: 0 10px 20px rgba(17, 24, 39, 0.15);
+}
+
+/* Promo */
+.promo-section {
+  padding: 4rem 0;
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.promo-banner {
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  transition: var(--transition);
+}
+
+.promo-banner:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--deep-shadow);
+}
+
+.promo-content {
+  position: relative;
+  z-index: 2;
+  padding: 2.5rem;
+  max-width: 380px;
+}
+
+.promo-subtitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.65rem;
+}
+
+.promo-title {
+  color: #fff;
+  font-size: var(--fs-2xl);
+  line-height: 1.2;
+  font-weight: 800;
+  margin: 0.75rem 0 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.promo-img {
+  position: absolute;
+  right: -10px;
+  bottom: -10px;
+  width: 50%;
+  height: 110%;
+  object-fit: cover;
+  z-index: 1;
+  transition: transform 1s ease;
+}
+
+.promo-banner:hover .promo-img {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+.banner-green {
+  background: linear-gradient(135deg, #059669, #064e3b);
+}
+
+.banner-beige {
+  background: linear-gradient(135deg, #f97316, #0f172a);
+}
+
+/* Deals */
+.deals-section {
+  padding: 5rem 0;
+  background-color: #f8fafc;
+  border-radius: var(--border-radius-lg);
+  margin: 2rem 0;
+}
+
+.deals-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.deals-title-area p {
+  color: var(--text-light);
+  margin-top: 0.5rem;
+  font-weight: 500;
+  font-size: var(--fs-base);
+}
+
+.countdown-timer {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.timer-box {
+  width: 80px;
+  border-radius: 12px;
+  padding: 1rem 0.5rem;
+  text-align: center;
+  background: var(--white);
+  box-shadow: var(--soft-shadow);
+  border: 1px solid #f1f5f9;
+}
+
+.timer-box span {
+  display: block;
+  font-size: var(--fs-2xl);
+  font-weight: 800;
+  color: var(--secondary-color);
+  line-height: 1;
+}
+
+.timer-box small {
+  display: block;
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.6rem;
+  margin-top: 0.25rem;
+  letter-spacing: 0.05em;
+}
+
+/* Testimonials */
+.testimonials-section-premium {
+  padding: 6rem 0;
+}
+
+.testimonials-grid-premium {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.testimonial-card-premium {
+  background: var(--white);
+  border-radius: var(--border-radius-md);
+  padding: 2.5rem;
+  border: 1px solid #f1f5f9;
+  transition: var(--transition);
+}
+
+.testimonial-card-premium:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--deep-shadow);
+  border-color: transparent;
+}
+
+.quote-icon {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  opacity: 0.5;
+}
+
+.testimonial-text {
+  color: var(--text-light);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.testimonial-footer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-info h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.testimonial-info span {
+  display: block;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.testimonial-rating {
+  color: #fbbf24;
+  display: flex;
+  gap: 2px;
+  margin-top: 0.5rem;
+}
+
+/* Blog */
+.blog-section-premium {
+  padding: 4rem 0;
+}
+
+.section-header-split .btn-outline {
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .section-title { font-size: var(--fs-3xl); }
+  .promo-grid { grid-template-columns: 1fr; }
+  .deals-header { flex-direction: column; align-items: flex-start; }
+  .testimonials-grid-premium { grid-template-columns: 1fr; }
+  .section-header-split { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 768px) {
+  .section-header-split { gap: 1rem; }
+  .timer-box { width: 85px; padding: 1rem 0.4rem; }
+  .timer-box span { font-size: var(--fs-2xl); }
+  .promo-content { padding: 2.2rem; }
+  .promo-img { width: 60%; }
+}
+

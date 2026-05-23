@@ -1,0 +1,113 @@
+export const products = [
+  {
+    id: 1,
+    name: "Floral Print Dress",
+    price: 89,
+    originalPrice: 120,
+    discount: 25,
+    rating: 4.8,
+    reviews: 124,
+    category: "Women",
+    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop",
+    badge: "New",
+    type: "featured"
+  },
+  {
+    id: 2,
+    name: "Denim Jacket",
+    price: 129,
+    originalPrice: 150,
+    discount: 14,
+    rating: 4.7,
+    reviews: 89,
+    category: "Men",
+    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop",
+    badge: "Bestseller",
+    type: "new"
+  },
+  {
+    id: 3,
+    name: "Classic White Sneakers",
+    price: 75,
+    originalPrice: 95,
+    discount: 21,
+    rating: 4.9,
+    reviews: 210,
+    category: "Shoes",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
+    type: "bestseller"
+  },
+  {
+    id: 4,
+    name: "Luxury Handbag",
+    price: 249,
+    originalPrice: 350,
+    discount: 28,
+    rating: 4.6,
+    reviews: 56,
+    category: "Bags",
+    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1000&auto=format&fit=crop",
+    badge: "Limited",
+    type: "top-rated"
+  },
+  {
+    id: 5,
+    name: "Smart Watch",
+    price: 199,
+    originalPrice: 249,
+    discount: 20,
+    rating: 4.8,
+    reviews: 167,
+    category: "Electronics",
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1000&auto=format&fit=crop",
+    type: "featured"
+  },
+  {
+    id: 6,
+    name: "Perfume for Women",
+    price: 59,
+    originalPrice: 80,
+    discount: 26,
+    rating: 4.5,
+    reviews: 43,
+    category: "Beauty",
+    image: "https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1000&auto=format&fit=crop",
+    type: "deals"
+  },
+  {
+    id: 7,
+    name: "Wireless Headphones",
+    price: 149,
+    originalPrice: 199,
+    discount: 25,
+    rating: 4.7,
+    reviews: 312,
+    category: "Electronics",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000&auto=format&fit=crop",
+    type: "deals"
+  },
+  {
+    id: 8,
+    name: "Kids School Bag",
+    price: 45,
+    originalPrice: 60,
+    discount: 25,
+    rating: 4.4,
+    reviews: 28,
+    category: "Kids",
+    image: "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?q=80&w=1000&auto=format&fit=crop",
+    type: "deals"
+  },
+  {
+    id: 9,
+    name: "Men Casual Shirt",
+    price: 65,
+    originalPrice: 85,
+    discount: 23,
+    rating: 4.6,
+    reviews: 74,
+    category: "Men",
+    image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=1000&auto=format&fit=crop",
+    type: "deals"
+  }
+];
