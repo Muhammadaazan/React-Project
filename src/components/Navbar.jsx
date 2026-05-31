@@ -1,16 +1,17 @@
 import React, { useState } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { Search, User, Heart, ShoppingCart, Menu } from 'lucide-react';
-
+import { useFavorites } from '../context/FavoritesContext';
+import { useCart } from '../context/CartContext';
 import './Components.css';
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const location = useLocation();
-  const navigate = useNavigate();
+  const { favorites } = useFavorites();
+  const { getTotalItems } = useCart();
 
-  const goLoginFromHere = () => {
-    navigate('/login', { state: { from: { pathname: location.pathname } } });
+  const handleNavClick = () => {
+    // Action placeholder
   };
 
   return (
@@ -26,7 +27,7 @@ const Navbar = () => {
           <div className="navbar-center">
             <div className="search-container">
               <input type="text" placeholder="Search for products, brands and more..." />
-              <button className="search-btn" onClick={goLoginFromHere}>
+              <button className="search-btn" onClick={handleNavClick}>
                 <Search size={20} />
               </button>
             </div>
@@ -36,28 +37,26 @@ const Navbar = () => {
             <Link
               to="/login"
               className="nav-icon-item"
-              onClick={(e) => {
-                // prevent instant nav and pass state
-                e.preventDefault();
-                goLoginFromHere();
-              }}
             >
               <User size={22} />
               <span className="icon-label">Account</span>
             </Link>
 
-            <div className="nav-icon-item" style={{ cursor: 'pointer' }} onClick={goLoginFromHere}>
-              <Heart size={22} />
+            <Link to="/wishlist" className="nav-icon-item">
+              <div className="cart-icon-wrapper">
+                <Heart size={22} />
+                <span className="cart-badge">{favorites.length}</span>
+              </div>
               <span className="icon-label">Wishlist</span>
-            </div>
+            </Link>
 
-            <div className="nav-icon-item" style={{ cursor: 'pointer' }} onClick={goLoginFromHere}>
+            <Link to="/cart" className="nav-icon-item">
               <div className="cart-icon-wrapper">
                 <ShoppingCart size={22} />
-                <span className="cart-badge">3</span>
+                <span className="cart-badge">{getTotalItems()}</span>
               </div>
               <span className="icon-label">Cart</span>
-            </div>
+            </Link>
 
             <button className="mobile-menu-btn" onClick={() => setIsMobileMenuOpen(true)}>
               <Menu size={24} />

@@ -1,13 +1,10 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Truck, RefreshCcw, ShieldCheck } from 'lucide-react';
 import './Components.css';
 
 const Hero = () => {
-  const navigate = useNavigate();
-
   const handleAction = () => {
-    navigate('/login');
+    // Action removed
   };
 
   return (
@@ -32,13 +29,13 @@ const Hero = () => {
         <div className="hero-visual">
           <div className="hero-circle-bg"></div>
           <img 
-            src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1000&auto=format&fit=crop" 
+            src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
             alt="Fashion Model" 
             className="hero-main-img"
           />
 
           {/* Floating Cards */}
-          <div className="floating-card sunglasses-card animate-float" onClick={handleAction} style={{ cursor: 'pointer' }}>
+          <div className="floating-card sunglasses-card" onClick={handleAction} style={{ cursor: 'pointer' }}>
             <div className="card-glass-content">
               <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=200&auto=format&fit=crop" alt="Sunglasses" />
               <div className="floating-info">
@@ -48,7 +45,7 @@ const Hero = () => {
             </div>
           </div>
 
-          <div className="floating-card bag-card animate-float-delayed" onClick={handleAction} style={{ cursor: 'pointer' }}>
+          <div className="floating-card bag-card" onClick={handleAction} style={{ cursor: 'pointer' }}>
             <div className="card-glass-content">
               <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=200&auto=format&fit=crop" alt="Bag" />
               <div className="floating-info">

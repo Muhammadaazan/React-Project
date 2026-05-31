@@ -1,5 +1,4 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import '../components/Auth.css';
 
 function Landing() {
@@ -15,10 +14,10 @@ function Landing() {
         </div>
 
         <div className="landing-actions">
-          <button className="auth-btn" onClick={() => navigate('/login')}>
+          <button className="auth-btn" onClick={() => {}}>
             Login to Account
           </button>
-          <button className="auth-btn secondary-auth-btn" onClick={() => navigate('/signup')}>
+          <button className="auth-btn secondary-auth-btn" onClick={() => {}}>
             Create New Account
           </button>
         </div>

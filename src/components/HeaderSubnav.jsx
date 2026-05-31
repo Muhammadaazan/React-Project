@@ -1,27 +1,17 @@
 import React from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import './Components.css';
 
 const HeaderSubnav = () => {
   const location = useLocation();
-  const navigate = useNavigate();
 
   const navLinks = [
     { label: 'Home', to: '/', redirect: false },
-    { label: 'Shop', to: '/shop', redirect: true },
-    { label: 'Men', to: '#', redirect: true },
-    { label: 'Women', to: '#', redirect: true },
-    { label: 'Kids', to: '#', redirect: true },
-    { label: 'Best Sellers', to: '#', redirect: true },
-    { label: 'New Arrivals', to: '#', redirect: true },
-    { label: 'Deals', to: '#', redirect: true },
-    { label: 'Blog', to: '#', redirect: true },
-    { label: 'Contact Us', to: '#', redirect: true },
+    { label: 'Shop', to: '/shop', redirect: false },
+    { label: 'Best Sellers', to: '/best-sellers', redirect: false },
+    { label: 'Blog', to: '/blog', redirect: false },
+    { label: 'Contact Us', to: '/contact-us', redirect: false },
   ];
-
-  const goLoginFromHere = () => {
-    navigate('/login', { state: { from: { pathname: location.pathname } } });
-  };
 
   return (
     <div className="header-subnav-wrapper">
@@ -35,12 +25,6 @@ const HeaderSubnav = () => {
                 <Link
                   to={link.to}
                   className={`subnav-link ${location.pathname === link.to ? 'active' : ''}`}
-                  onClick={(e) => {
-                    if (link.redirect) {
-                      e.preventDefault();
-                      goLoginFromHere();
-                    }
-                  }}
                   style={link.redirect ? { cursor: 'pointer' } : {}}
                 >
                   {link.label}

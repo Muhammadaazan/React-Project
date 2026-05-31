@@ -4,16 +4,21 @@ import Home from "./pages/Home";
 import Login from "./components/Login";
 import Signup from "./components/Signup";
 import AuthLanding from "./components/AuthLanding";
+import Shop from "./pages/Shop";
+import Wishlist from "./pages/Wishlist";
+import Cart from "./pages/Cart";
+import Blog from "./pages/Blog";
+import ContactUs from "./pages/ContactUs";
 import Layout from "./components/Layout";
+import Toast from "./components/Toast";
+import { FavoritesProvider } from "./context/FavoritesContext";
+import { CartProvider } from "./context/CartContext";
+import { NotificationProvider } from "./context/NotificationContext";
 import "./App.css";
 
 // Stubs for other pages
-const Shop = () => <div style={{padding: '100px', textAlign: 'center'}}><h2>Shop Page Coming Soon</h2></div>;
 const ProductDetails = () => <div style={{padding: '100px', textAlign: 'center'}}><h2>Product Details Page Coming Soon</h2></div>;
-const Cart = () => <div style={{padding: '100px', textAlign: 'center'}}><h2>Cart Page Coming Soon</h2></div>;
 const BestSellers = () => <div style={{padding: '100px', textAlign: 'center'}}><h2>Best Sellers Coming Soon</h2></div>;
-const Blog = () => <div style={{padding: '100px', textAlign: 'center'}}><h2>Blog Coming Soon</h2></div>;
-const ContactUs = () => <div style={{padding: '100px', textAlign: 'center'}}><h2>Contact Us Coming Soon</h2></div>;
 
 const AppContent = () => {
   const location = useLocation();
@@ -46,6 +51,7 @@ const AppContent = () => {
         <Route path="/" element={<Home />} />
         <Route path="/home" element={<Home />} />
         <Route path="/shop" element={<Shop />} />
+        <Route path="/wishlist" element={<Wishlist />} />
         <Route path="/best-sellers" element={<BestSellers />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/contact-us" element={<ContactUs />} />
@@ -60,7 +66,14 @@ const AppContent = () => {
 function App() {
   return (
     <Router>
-      <AppContent />
+      <NotificationProvider>
+        <FavoritesProvider>
+          <CartProvider>
+            <Toast />
+            <AppContent />
+          </CartProvider>
+        </FavoritesProvider>
+      </NotificationProvider>
     </Router>
   );
 }

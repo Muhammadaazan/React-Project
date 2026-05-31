@@ -1,11 +1,8 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import { categories } from '../data/categories';
 import './Components.css';
 
 const Categories = () => {
-  const navigate = useNavigate();
-
   return (
     <section className="categories-section">
       <div className="container">
@@ -19,7 +16,7 @@ const Categories = () => {
             <div 
               key={index} 
               className="category-card-circular" 
-              onClick={() => navigate('/login')}
+              onClick={() => {}}
               style={{ cursor: 'pointer' }}
             >
               <div className="category-img-wrapper">

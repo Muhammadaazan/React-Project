@@ -75,7 +75,7 @@ function Login() {
 
           <div className="auth-footer">
             Don't have an account? 
-            <button className="auth-footer-link" onClick={() => navigate('/signup')}>Sign Up</button>
+            <button className="auth-footer-link" onClick={() => {}}>Sign Up</button>
           </div>
         </div>
       </div>

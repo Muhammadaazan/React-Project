@@ -8,7 +8,7 @@ export const products = [
     rating: 4.8,
     reviews: 124,
     category: "Women",
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1773846175121-4f0ccb41075b?q=80&w=663&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     badge: "New",
     type: "featured"
   },
@@ -21,7 +21,7 @@ export const products = [
     rating: 4.7,
     reviews: 89,
     category: "Men",
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8RGVuaW0lMjBKYWNrZXR8ZW58MHx8MHx8fDI%3D",
     badge: "Bestseller",
     type: "new"
   },

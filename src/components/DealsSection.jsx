@@ -40,7 +40,7 @@ const DealsSection = () => {
             <div className="timer-box"><span>{timeLeft.minutes.toString().padStart(2, '0')}</span><small>Mins</small></div>
             <div className="timer-box"><span>{timeLeft.seconds.toString().padStart(2, '0')}</span><small>Secs</small></div>
           </div>
-          <button className="btn-outline" onClick={() => navigate('/login')}>View All Deals</button>
+          <button className="btn-outline" onClick={() => {}}>View All Deals</button>
         </div>
 
         <div className="products-grid-premium">

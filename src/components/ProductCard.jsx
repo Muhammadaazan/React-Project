@@ -1,22 +1,32 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Heart, Star, ShoppingBag, Eye, ArrowRight } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { useFavorites } from '../context/FavoritesContext';
+import { useCart } from '../context/CartContext';
+import { useNotification } from '../context/NotificationContext';
 import './Components.css';
 
 const ProductCard = ({ product }) => {
-  const navigate = useNavigate();
   const { isAuthenticated } = useAuth();
+  const { isFavorite, toggleFavorite } = useFavorites();
+  const { addToCart } = useCart();
+  const { addNotification } = useNotification();
 
   const handleCardClick = (e) => {
     // Prevent navigation if clicking on action buttons
     if (e.target.closest('.action-btn-circle')) return;
+    // Navigation removed
+  };
 
-    if (isAuthenticated) {
-      navigate('/shop');
-    } else {
-      navigate('/login', { state: { from: { pathname: '/shop' } } });
-    }
+  const handleWishlistClick = (e) => {
+    e.stopPropagation();
+    toggleFavorite(product);
+  };
+
+  const handleAddToCart = (e) => {
+    e.stopPropagation();
+    addToCart(product);
+    addNotification(`${product.name} added to cart!`, 'success');
   };
 
   return (
@@ -27,9 +37,15 @@ const ProductCard = ({ product }) => {
         <img src={product.image} alt={product.name} />
         
         <div className="product-actions-overlay">
-          <button className="action-btn-circle" title="Add to Wishlist"><Heart size={18} /></button>
+          <button 
+            className={`action-btn-circle ${isFavorite(product.id) ? 'active' : ''}`} 
+            title="Add to Wishlist"
+            onClick={handleWishlistClick}
+          >
+            <Heart size={18} fill={isFavorite(product.id) ? 'currentColor' : 'none'} />
+          </button>
           <button className="action-btn-circle" title="Quick View"><Eye size={18} /></button>
-          <button className="action-btn-circle" title="Add to Cart"><ShoppingBag size={18} /></button>
+          <button className="action-btn-circle" title="Add to Cart" onClick={handleAddToCart}><ShoppingBag size={18} /></button>
         </div>
 
         <div className="add-to-cart-hover">
